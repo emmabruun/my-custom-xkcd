@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+
+  <title>My XKCD-Style Cartoon</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.xkcd@2/dist/chart.xkcd.min.js"></script>
+</head>
+
+<body>
+
+  <svg class="my-chart"></svg>
+
+  <script>
+
+    const svg = document.querySelector('.my-chart');
+
+    new chartXkcd.Line(svg, {
+
+      title: 'My First XKCD-Style Cartoon',
+
+      xLabel: 'Time',
+
+      yLabel: 'Level of enthusiasm',
+
+      data: {
+
+        labels: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday'
+        ],
+
+        datasets: [
+          {
+            label: 'How I thought the week would go',
+
+            data: [
+              100,
+              90,
+              80,
+              70,
+              60
+            ]
+          },
+
+          {
+            label: 'How the week actually went',
+
+            data: [
+              100,
+              70,
+              40,
+              15,
+              5
+            ]
+          }
+        ]
+      },
+
+      options: {}
+
+    });
+
+  </script>
+
+</body>
+</html>
